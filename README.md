@@ -5,7 +5,7 @@ An analog clock built with Python's standard turtle module. It shows the current
 ## Requirements
 - Python 3
 - Turtle support
-- 
+
 No external libraries are used.
 
 ## How to run
